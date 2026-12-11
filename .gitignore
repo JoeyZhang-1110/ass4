@@ -1,0 +1,7 @@
+data/
+__pycache__/
+*.pyc
+results/cache/
+results/log_*.txt
+report/report.html
+mlds_assignment4.pdf
